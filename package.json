@@ -17,7 +17,8 @@
     "build": "turbo run build",
     "check-types": "turbo run check-types",
     "lint": "npx ultracite@latest lint",
-    "format": "npx ultracite@latest format"
+    "format": "npx ultracite@latest format",
+    "format:check": "npx ultracite@latest format --check"
   },
   "dependencies": {
     "next": "^15.3.4",
